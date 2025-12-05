@@ -1,0 +1,140 @@
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+}
+ul {
+  list-style: none;
+}
+body {
+  font-family: "Source Serif 4", serif;
+}
+nav .logo-img i {
+  background-color: #fd402a;
+}
+nav li {
+  transition: color 0.5s;
+}
+nav li:hover {
+  color: #fd402a;
+  cursor: pointer;
+}
+.content {
+  margin-block: 30px;
+}
+.image-content {
+  min-height: 100vh;
+  background-image: url(../images/1.avif);
+  background-position: center center;
+  background-size: cover;
+}
+
+.image-content .reviews {
+  top: 30px;
+  left: 30px;
+  padding: 10px 20px;
+  border-radius: 20px;
+}
+.image-content .layer-time {
+  bottom: 30px;
+  left: 30px;
+  width: 90%;
+  padding: 10px 20px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.caption-content .iecon-titel .span1 {
+  background-color: #dbfce7;
+  color: #329e5e;
+  border-radius: 15px;
+  padding: 5px 10px;
+  margin-right: 10px;
+}
+.caption-content .iecon-titel .span2 {
+  background-color: #dbeafe;
+  color: #315fe9;
+  border-radius: 15px;
+  padding: 5px 10px;
+}
+
+.caption-content .caption-titel i {
+  background-color: #ffedd4;
+  padding: 15px 20px;
+  border-radius: 8px;
+  transition: background-color 0.5s;
+  margin-inline: 5px;
+}
+.caption-content .caption-titel i:hover {
+  background-color: #ffd6a7;
+}
+
+/* Navs & tabs */
+/* !Ingredients */
+#pills-Ingredients ul li .s {
+  background-color: #ff6900;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 50%;
+  margin-right: 5px;
+}
+/* !Instructions */
+#pills-Instructions ul li .s {
+  background-color: #ff6900;
+  color: #fff;
+  padding: 20px;
+  border-radius: 20px;
+  margin-right: 5px;
+  display: inline-block;
+}
+/* !Nutrition */
+#pills-Nutrition ul li {
+  width: 49%;
+  background-color: #f9fafb;
+}
+
+/* !Chef's Tips */
+#pills-Chef ul li {
+  background-color: #fffbeb;
+}
+#pills-Chef ul li:hover {
+  border: 0.5px solid #e17100;
+}
+
+button {
+  background: linear-gradient(90deg, #ff7b00 0%, #ff3d5a 100%);
+  color: #fff;
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: none;
+  transition: transform 0.5s;
+  margin: 20px;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+button.active {
+  color: #f54900 !important;
+  border-bottom: 3px solid #f54900 !important;
+  background-color: transparent !important;
+}
+.btn {
+  color: #68717e;
+  transition: color 0.5s;
+}
+.btn:hover {
+  color: #364153;
+}
+
+/* !media */
+@media screen and (max-width: 991px) {
+  .image-content {
+    border-radius: 15px;
+  }
+  .caption-content {
+    border-radius: 15px;
+  }
+}
